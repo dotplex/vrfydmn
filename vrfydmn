@@ -908,6 +908,11 @@ if __name__ == "__main__":
                         default=False,
                         action="store_true",
                         help="Reject mail, if a sender uses our domain")
+    parser.add_argument("--sender-alignment", "-A",
+                        default=False,
+                        action="store_true",
+                        help="Reject mail if the From: header domain does "
+                             "not match the envelope sender domain")
     parser.add_argument("--action", "-a",
                         default="reject",
                         choices=["accept", "reject", "quarantine"],
